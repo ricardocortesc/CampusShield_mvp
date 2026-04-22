@@ -1,0 +1,6 @@
+# Definición de arquitectura de la solución
+- Se debe presentar la arquitectura del sistema, incluyendo sus componentes principales y los flujos de interacción, asegurando coherencia con los requerimientos definidos. (Está pendiente pero no lo veo crítico con la experticia de ustedes en el tema).
+# Diseño de la solución y planeación del sprint
+- Incluye la elaboración de wireframes, mockups y la organización general de la solución. Adicionalmente, se debe evidenciar la planeación del sprint de construcción, con una estructura clara de trabajo. (En algunos grupos ya he evidenciado este aspecto, también han trabajado en herramientas como Stitch que ha facilitado el modelamiento, lo conversamos el martes cuando me muestren el avance de la prueba de concepto y lo van consignando en el documento)
+# Integración y organización de evidencias
+- Finalmente, se debe evidenciar la integración coherente entre el problema, el backlog, el diseño, el prototipo y el enfoque de triple impacto, junto con una adecuada organización de todas las evidencias del proceso. (Esto básicamente es la estructura final de lo que hemos realizado en este corte. El trabajo debe estar organizado de acuerdo con este punto)
